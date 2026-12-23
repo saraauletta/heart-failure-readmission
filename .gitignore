@@ -1,0 +1,13 @@
+# Dati dei pazienti: non vanno mai caricati
+*.csv
+*.xlsx
+*.xls
+*.parquet
+*.pkl
+
+# File locali
+.DS_Store
+.idea/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
